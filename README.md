@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm AL SAMEE RUBAIYAT ISLAM</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center">A passionate frontend developer from Bangladesh</h3>
 
 - 🔭 I’m currently working on **digital dokan**
 
